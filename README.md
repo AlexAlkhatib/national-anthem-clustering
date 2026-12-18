@@ -202,8 +202,6 @@ national-anthem-clustering/
 
 ```
 
-> Les fichiers `anthems_with_clusters_hierarchical.csv` et `national-anthem-clustering.pdf` proviennent de la **v1** et ne correspondent plus au pipeline actuel.
-
 ---
 
 ## ▶️ Exécution
