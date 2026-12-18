@@ -163,16 +163,43 @@ Chaque cluster est documenté dans le notebook par : **termes spécifiques** (po
 ## 🗃️ Arborescence
 
 ```
-📦 Anthem-Clustering
- ┣ 📓 national-anthem-clustering.ipynb   # notebook exécuté (83 cellules, 20 figures)
- ┣ 📄 anthems.csv                        # données brutes
- ┣ 📄 anthems_features.csv               # 21 features par pays
- ┣ 📄 anthems_with_clusters.csv          # clusters (K-Means, Ward, average, thématique) + features + coordonnées
- ┣ 📄 anthems_vectorized.pkl             # matrice TF-IDF + vocabulaire + paramètres
- ┣ 📁 data/world_countries.geojson       # fond Natural Earth 110m (carte hors-ligne)
- ┣ 📁 figures/                           # 20 figures PNG (140 dpi)
- ┣ 📄 README.md
- ┗ 📄 LICENSE
+national-anthem-clustering/
+├── LICENSE
+├── README.md
+├── data/
+│   ├── anthems.csv
+│   ├── anthems_features.csv
+│   └── anthems_with_clusters.csv
+├── figures/
+│   ├── 01_longueur_hymnes.png
+│   ├── 02_vocabulaire.png
+│   ├── 03_features_structurelles.png
+│   ├── 03_jaccard_paires.png
+│   ├── 04_themes_par_continent.png
+│   ├── 05_correlations.png
+│   ├── 06_radar_continents.png
+│   ├── 07_tfidf_termes.png
+│   ├── 08_svd_variance.png
+│   ├── 09_svd_plan.png
+│   ├── 10_choix_k.png
+│   ├── 11_silhouette_kmeans.png
+│   ├── 12_dendrogramme.png
+│   ├── 13_silhouette_linkages.png
+│   ├── 14_ari_modeles.png
+│   ├── 15_profils_thematiques.png
+│   ├── 16_clusters_continents.png
+│   ├── 17_profils_clusters.png
+│   ├── 18_wordclouds.png
+│   └── 19_carte_clusters.png
+├── model/
+│   └── anthems_vectorized.pkl
+├── national-anthem-clustering.ipynb
+├── national-anthem-clustering.pdf
+└── original/
+    ├── app.py
+    ├── national-anthem-clustering.ipynb
+    └── requirements.txt
+
 ```
 
 > Les fichiers `anthems_with_clusters_hierarchical.csv` et `national-anthem-clustering.pdf` proviennent de la **v1** et ne correspondent plus au pipeline actuel.
